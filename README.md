@@ -348,7 +348,7 @@ Possible improvements include:
 
 ## Author
 
-**Akhil Venkat**
+**Teki Akhil Venkat**
 
 B.Tech – Computer Science / AIML
 
