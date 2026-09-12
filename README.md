@@ -334,7 +334,7 @@ Possible improvements include:
 
 - Real SMS/email OTP service
 - Database integration
-- Password hashing
+- Password hashing 
 - JWT-based authentication
 - Session management
 - Forgot-password functionality
